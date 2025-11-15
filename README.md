@@ -1,3 +1,17 @@
+Installation and Running the Project
+step 1:
+git clone https://github.com/parthsavaliya451/earthquake-visualizer.git
+cd earthquake-visualizer
+
+step 2:
+npm i 
+
+step 3:
+npm run dev
+
+
+
+
 Earthquake Data Visualization Project
 
 This project is a React + TypeScript web application that loads the latest monthly earthquake data from the USGS CSV feed. It displays the data in a responsive two-panel layout:
